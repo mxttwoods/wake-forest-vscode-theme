@@ -1,0 +1,44 @@
+{
+  "name": "wake-forest-theme",
+  "displayName": "Wake Forest — Old Gold & Black",
+  "description": "An unofficial, polished Wake Forest-inspired theme suite in Old Gold and Black.",
+  "version": "1.0.0",
+  "publisher": "matthewwoods",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "wake forest",
+    "demon deacons",
+    "old gold",
+    "black",
+    "dark theme",
+    "light theme"
+  ],
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#0F0E0C",
+    "theme": "dark"
+  },
+  "extensionKind": [
+    "ui"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Wake Forest: Deacon Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/deacon-dark-color-theme.json"
+      },
+      {
+        "label": "Wake Forest: Reynolda Light",
+        "uiTheme": "vs",
+        "path": "./themes/reynolda-light-color-theme.json"
+      }
+    ]
+  }
+}
